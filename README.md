@@ -1,3 +1,5 @@
+> **Read-only mirror:** Development happens on [GitLab](https://gitlab.com/sutipojr/shots). This GitHub repository is mirrored automatically; please open issues and merge requests on GitLab.
+
 <div align="center">
 
 <img src="docs/icon.png" width="120" alt="Shots app icon">
