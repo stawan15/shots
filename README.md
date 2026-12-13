@@ -10,7 +10,7 @@ A macOS menu-bar app and command-line tool that reads each screenshot with on-de
 Vision OCR, works out what it shows, gives it a descriptive filename, and files it
 into folders by topic or by day.
 
-[![CI](https://github.com/stawan15/shots/actions/workflows/ci.yml/badge.svg)](https://github.com/stawan15/shots/actions/workflows/ci.yml)
+[![CI](https://gitlab.com/sutipojr/shots/badges/main/pipeline.svg)](https://gitlab.com/sutipojr/shots/-/pipelines)
 [![Platform](https://img.shields.io/badge/platform-macOS%2014%2B-black)](#requirements)
 [![Swift](https://img.shields.io/badge/swift-6.0-orange)](Package.swift)
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
@@ -99,7 +99,7 @@ After that it launches normally.
 ### From source
 
 ```sh
-git clone https://github.com/stawan15/shots.git
+git clone https://gitlab.com/sutipojr/shots.git
 cd shots
 
 ./install.sh          # command-line tool  -> ~/.local/bin/shots
