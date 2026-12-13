@@ -1,0 +1,10 @@
+image: swift:6.0
+
+stages:
+  - test
+
+test:
+  stage: test
+  script:
+    - swift build -c release --product shots-selftest
+    - .build/release/shots-selftest
